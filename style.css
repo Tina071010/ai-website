@@ -1,0 +1,475 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Alfa+Slab+One&display=swap');
+
+:root {
+  --main-bg: #fff;
+  --main-accent: #7c4c5b;
+  --main-accent-light: #e7e7ed;
+  --main-accent-fade: #f5f5f7;
+  --main-text: #7c4c5b;
+  --footer-bg: #7c4c5b;
+  --footer-text: #fff;
+  --logo-dot: #d6c7d1;
+}
+
+html {
+  box-sizing: border-box;
+  font-size: 18px;
+}
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+body {
+  margin: 0;
+  font-family: 'Roboto', Arial, sans-serif;
+  background: var(--main-bg);
+  color: var(--main-text);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.2rem 2vw 1.2rem 1vw;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: var(--main-text);
+  letter-spacing: 0.01em;
+}
+.logo-dot {
+  width: 28px;
+  height: 28px;
+  background: var(--logo-dot);
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 0.7rem;
+}
+.nav {
+  display: flex;
+  gap: 2rem;
+}
+.nav a {
+  color: var(--main-text);
+  text-decoration: none;
+  font-size: 1rem;
+  padding-bottom: 2px;
+  border-bottom: 1px solid transparent;
+  transition: border 0.2s;
+}
+.nav a.active,
+.nav a:hover {
+  border-bottom: 1px solid var(--main-text);
+}
+
+.hero, .about-hero {
+  background: var(--main-accent);
+  color: #fff;
+  text-align: center;
+  padding: 4rem 1rem 3rem 1rem;
+}
+.hero h1, .about-hero h1, .game-types h1 {
+  font-family: 'Alfa Slab One', serif;
+  font-size: 3rem;
+  margin: 0 0 1.5rem 0;
+  letter-spacing: 0.01em;
+}
+.hero p {
+  max-width: 700px;
+  margin: 0 auto 2.5rem auto;
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+.scroll-down {
+  margin: 2.5rem auto 0 auto;
+  font-size: 2rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  background: #fff;
+  color: var(--main-accent);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+.plan-visit {
+  background: #fff;
+  padding: 3rem 1rem 2rem 1rem;
+  text-align: center;
+}
+.plan-visit h2 {
+  font-family: 'Alfa Slab One', serif;
+  color: var(--main-accent);
+  font-size: 2rem;
+  margin-bottom: 0.2rem;
+}
+.plan-visit .subtitle {
+  color: var(--main-text);
+  margin-bottom: 2rem;
+}
+.visit-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+.visit-card {
+  background: var(--main-accent-light);
+  border-radius: 12px;
+  padding: 1.5rem 1.2rem;
+  min-width: 220px;
+  max-width: 270px;
+  flex: 1 1 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.visit-card h3 {
+  color: var(--main-text);
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+.visit-card p {
+  color: var(--main-text);
+  font-size: 1rem;
+  margin-bottom: 1.2rem;
+}
+.visit-btn {
+  border: 1.5px solid var(--main-text);
+  background: transparent;
+  color: var(--main-text);
+  border-radius: 2rem;
+  padding: 0.4rem 1.2rem;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: background 0.2s, color 0.2s;
+}
+.visit-btn:hover {
+  background: var(--main-text);
+  color: #fff;
+}
+
+.footer {
+  background: var(--footer-bg);
+  color: #fff;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+}
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2vw 0.5rem 2vw;
+}
+.footer-logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.1rem;
+}
+.footer-logo .logo-dot {
+  margin-right: 0.7rem;
+  background: var(--logo-dot);
+}
+.footer-links, .footer-contact {
+  font-size: 1rem;
+}
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #e7e7ed44;
+  padding: 0.7rem 2vw 1.2rem 2vw;
+  font-size: 0.95rem;
+  color: #e7e7ed;
+}
+
+/* About Page */
+.about-hero {
+  padding: 3.5rem 1rem 2.5rem 1rem;
+  text-align: left;
+  position: relative;
+}
+.about-hero h1 {
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+.about-hero-desc {
+  color: #fff;
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin-top: 1.5rem;
+}
+.benefits {
+  background: #fff;
+  padding: 2.5rem 1rem 2rem 1rem;
+}
+.benefits h2 {
+  font-family: 'Alfa Slab One', serif;
+  color: var(--main-accent);
+  font-size: 2rem;
+  margin-bottom: 0.2rem;
+}
+.benefits .subtitle {
+  color: var(--main-text);
+  margin-bottom: 2rem;
+}
+.benefit-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem 3rem;
+  justify-content: flex-start;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.benefit-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2rem;
+  min-width: 260px;
+  max-width: 320px;
+  flex: 1 1 260px;
+  margin-bottom: 1.2rem;
+}
+.benefit-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--main-accent-light);
+  border-radius: 50%;
+  margin-top: 0.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.benefit-icon:after {
+  content: "";
+  display: block;
+  width: 28px;
+  height: 14px;
+  border-radius: 14px 14px 0 0;
+  border: 3px solid var(--main-accent);
+  border-bottom: none;
+  position: absolute;
+  left: 10px;
+  top: 18px;
+}
+.benefit-item strong {
+  font-size: 1.1rem;
+  color: var(--main-text);
+  font-weight: 700;
+}
+.benefit-item span {
+  color: #7c4c5b99;
+  font-size: 1rem;
+}
+
+.groups {
+  background: var(--main-accent-fade);
+  padding: 2.5rem 1rem 2.5rem 1rem;
+}
+.groups-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  max-width: 1100px;
+  margin: 0 auto 1.5rem auto;
+}
+.groups-header h2 {
+  font-family: 'Alfa Slab One', serif;
+  color: var(--main-accent);
+  font-size: 2rem;
+  margin: 0;
+}
+.groups-desc {
+  color: var(--main-text);
+  font-size: 1.1rem;
+  max-width: 400px;
+  margin-left: 2rem;
+}
+.group-card {
+  display: flex;
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  max-width: 1100px;
+  margin: 0 auto;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.group-img {
+  width: 40%;
+  min-width: 180px;
+  background: #d6c7d1 url('https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80') center/cover no-repeat;
+}
+.group-img-party {
+  background-image: url('https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80');
+}
+.group-info {
+  flex: 1;
+  padding: 2.2rem 2rem 2rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.group-info h3 {
+  color: var(--main-accent);
+  font-family: 'Alfa Slab One', serif;
+  font-size: 1.3rem;
+  margin: 0 0 0.7rem 0;
+}
+.group-info p {
+  color: var(--main-text);
+  font-size: 1.05rem;
+  margin-bottom: 1.2rem;
+}
+.group-btn {
+  border: 1.5px solid var(--main-accent);
+  background: transparent;
+  color: var(--main-accent);
+  border-radius: 2rem;
+  padding: 0.4rem 1.2rem;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: background 0.2s, color 0.2s;
+  width: fit-content;
+}
+.group-btn:hover {
+  background: var(--main-accent);
+  color: #fff;
+}
+
+/* Game Types Page */
+.game-types {
+  background: #fff;
+  padding: 3rem 1rem 2rem 1rem;
+  text-align: left;
+}
+.game-types h1 {
+  color: var(--main-accent);
+  font-size: 2.2rem;
+  margin-bottom: 0.2rem;
+}
+.game-types .subtitle {
+  color: var(--main-text);
+  margin-bottom: 2rem;
+}
+.game-type-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem 2.5rem;
+  justify-content: flex-start;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.game-type-item {
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  min-width: 260px;
+  max-width: 320px;
+  flex: 1 1 260px;
+  margin-bottom: 1.2rem;
+  display: flex;
+  flex-direction: column;
+}
+.game-type-img {
+  width: 100%;
+  height: 140px;
+  background: #d6c7d1;
+  background-size: cover;
+  background-position: center;
+}
+.game-type-img-party {
+  background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80');
+}
+.game-type-img-coop {
+  background-image: url('https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=80');
+}
+.game-type-img-strategy {
+  background-image: url('https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80');
+}
+.game-type-img-deduction {
+  background-image: url('https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=400&q=80');
+}
+.game-type-img-card {
+  background-image: url('https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80');
+}
+.game-type-img-miniatures {
+  background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80');
+}
+.game-type-info {
+  padding: 1.2rem 1rem 1rem 1rem;
+}
+.game-type-info h3 {
+  color: var(--main-accent);
+  font-family: 'Alfa Slab One', serif;
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem 0;
+}
+.game-type-info p {
+  color: var(--main-text);
+  font-size: 1rem;
+}
+
+/* Responsive Styles */
+@media (max-width: 900px) {
+  .visit-cards, .benefit-list, .game-type-list {
+    flex-direction: column;
+    align-items: center;
+  }
+  .groups-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.7rem;
+  }
+  .group-card {
+    flex-direction: column;
+    min-width: 0;
+  }
+  .group-img {
+    width: 100%;
+    min-height: 180px;
+    min-width: 0;
+  }
+}
+@media (max-width: 600px) {
+  html {
+    font-size: 15px;
+  }
+  .header, .footer-main, .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .nav {
+    gap: 1.2rem;
+    flex-wrap: wrap;
+  }
+  .hero, .about-hero {
+    padding: 2.2rem 0.5rem 1.5rem 0.5rem;
+  }
+  .plan-visit, .benefits, .groups, .game-types {
+    padding: 1.5rem 0.5rem 1rem 0.5rem;
+  }
+  .visit-card, .benefit-item, .game-type-item {
+    min-width: 0;
+    max-width: 100%;
+    width: 100%;
+  }
+  .group-info {
+    padding: 1.2rem 1rem 1rem 1rem;
+  }
+}
